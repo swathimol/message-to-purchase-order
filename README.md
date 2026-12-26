@@ -32,3 +32,7 @@ The model only extracts. Pricing, limits and status are plain code.
 (Fill in after your runs: before change, after change, what broke.)
 
 Free tier data may be used by Google: send made-up orders only. If you hit a daily limit or the model is unavailable, set MODEL to another free model.
+<img width="934" height="403" alt="image" src="https://github.com/user-attachments/assets/01f88099-0ad8-4f5f-8991-78e27f6375a2" />
+<img width="917" height="245" alt="image" src="https://github.com/user-attachments/assets/5611caad-f719-481a-9e1b-d263a719f27d" />
+<img width="646" height="360" alt="image" src="https://github.com/user-attachments/assets/3a6a7ba1-4d81-4d5f-8a8f-76cf54dbaac3" />
+<img width="750" height="386" alt="image" src="https://github.com/user-attachments/assets/6d05e7bf-7d98-466b-81b2-4bd92d3cb524" />
