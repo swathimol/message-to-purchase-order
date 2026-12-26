@@ -9,7 +9,15 @@ A message becomes a structured order, code prices and checks it, a person approv
     pytest -q                              # no key needed
     python evals.py                        # Gemini free tier; takes several minutes
     uvicorn app:app --reload               # open http://127.0.0.1:8000/docs
-
+----------------------------------------
+#demo
+git clone https://github.com/swathimol/message-to-purchase-order.git
+cd message-to-purchase-order
+python -m pip install -r requirements.txt
+set GEMINI_API_KEY=your-key
+set MODEL=gemini-3.5-flash-lite
+python -m uvicorn app:app --reload
+------------------------------------------------------------------------
 ## Design
 The model only extracts. Pricing, limits and status are plain code.
 
